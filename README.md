@@ -1,0 +1,2 @@
+# -Global-Efficiency-of-Organ-Donations-Through-The-Lens-Of-Utilisation-Rates
+Analysed organ donor utilisation as a measure of healthcare efficiency, examining cross-country differences and trends over time. Investigated disparities between actual and utilised donors to explore potential system-level and contextual factors beyond medical constraints, using structured cross-country and longitudinal analysis.
